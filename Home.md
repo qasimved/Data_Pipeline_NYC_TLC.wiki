@@ -69,3 +69,10 @@ As required to export data set to parquet and avro, Two more data fusion pipelin
 ![Avro](https://github.com/qasimved/Data_Pipeline_NYC_TLC/blob/main/wiki-images/Export_to_avro_2.png)
 
 ![export_to_parquet_result](https://github.com/qasimved/Data_Pipeline_NYC_TLC/blob/main/wiki-images/Export_to_Parquet_2.png)
+
+
+## Deliverables
+
+* Definition of your output datasets. The formats include the schema definition (data types, names, etc): [Schema](https://github.com/qasimved/Data_Pipeline_NYC_TLC/blob/main/local_layer_schema.json)
+
+* Code of the queries (SQL or other query languages): [SQL](https://github.com/qasimved/Data_Pipeline_NYC_TLC/blob/main/Querries_SQL.txt) and [BigQuery](https://github.com/qasimved/Data_Pipeline_NYC_TLC/blob/main/Queries_BigQuery.txt)
